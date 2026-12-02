@@ -1,5 +1,14 @@
 # Progress
 
+## 2026-12-01 — hosted course and replacement delivery
+
+- Published the complete learner course at **https://course.trustcore.50by50.dev/** using the isolated `trustcore-course` Cloudflare Worker, static assets, and managed custom-domain certificate. Existing sites, mail, routes, and provider plans were preserved; Astra used its existing refreshed Wrangler login with no new grants or credential transfer.
+- The allowlisted package contains all ten lessons, approved videos and unchanged Brian narration, interactive presentations, captions, transcripts, guide, and a homepage skill-ZIP download. Public delivery requires no sign-in; a paywall is not configured.
+- Added streaming media range responses and a generated exact-size manifest after local testing showed that the Assets binding omits internal Content-Length. All 36 unit tests, lint, formatting, syntax, and repository type checking pass. The actual local Cloudflare runtime passed 93 asset checks and 80 media-range checks.
+- Independently verified public HTTPS, all 93 served assets, 80 range checks across all 20 MP4/M4A files, all captions, the byte-identical skill download, homepage entry, and real 404 behavior. Browser checks passed the Begin link, all ten narrated presentations and third-chapter selections, representative MP4 playback in lessons 1, 2, and 6, pilot keyboard seeking, and zero console errors. This does not claim a complete human watch-through or physical-device/Safari testing.
+- Sent Leah a new Gmail email after live verification, explaining that the online course replaces the Google Drive course download. Reattached the 6,623-byte skill ZIP; Gmail SENT readback confirmed the message, link, and attachment. The existing Drive archive remains available as a backup.
+- Source release: `1e1755c`; deployment `68a370b1-0bc9-4980-ba89-e7fb6341c044`; Worker version `e77d65d0-3fc0-4693-a196-c5d0499cad03`. See `hosting/README.md` and `hosting/release-evidence.json` for reproduction, verification, and rollback. Shared Codex allowance rose from 1% to 4%; no reset credits or new paid services were used.
+
 ## 2026-11-07 — requested browser recheck
 
 - Opened the finished course in the visible in-app browser, with generated lesson presentations and a local media server. Verified real MP4 playback, pause/keyboard seeking, captions, HTML animation, fullscreen controls, chapter navigation, and reduced motion.

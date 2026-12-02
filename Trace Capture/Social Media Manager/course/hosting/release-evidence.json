@@ -1,0 +1,663 @@
+{
+  "status": "live_verified",
+  "requestedDomain": "course.trustcore.50by50.dev",
+  "sourceCommit": "1e1755ca231a86b488318ae15f551a7788384926",
+  "releaseArchive": {
+    "bytes": 234557440,
+    "sha256": "0ba95769d9a71714a91a5e210aa1e650ed96d36cd78f3d0fa27d452ce3ca27a6",
+    "sourceCommit": "1e1755ca231a86b488318ae15f551a7788384926",
+    "fileCount": 98
+  },
+  "provider": "Cloudflare Workers with Static Assets and Custom Domain",
+  "worker": "trustcore-course",
+  "accountId": "b393d8ff72d57912119b872640d3511f",
+  "zoneId": "2ad6b3d042155b73baca25bea5b3be2d",
+  "assets": {
+    "count": 95,
+    "bytes": 234344945,
+    "lessonCount": 10,
+    "narrationUnchanged": true,
+    "videosUnchanged": true,
+    "skillZipSha256": "1bfbd88ffc085d06fddcdf704e79197b39d07001e863f9e52bffcf379cadfd4e"
+  },
+  "validation": {
+    "unitTestsPassed": 36,
+    "syntax": true,
+    "eslint": true,
+    "prettier": true,
+    "typecheck": true,
+    "localCloudflareRuntime": {
+      "status": "passed",
+      "baseUrl": "http://127.0.0.1:4177",
+      "checkedAt": "2026-12-02T03:35:19.878387+00:00",
+      "assetCount": 93,
+      "mediaRangeFiles": 20,
+      "rangeChecks": 80,
+      "homepageAndSkillLink": true,
+      "unknownRouteStatus": 404
+    },
+    "publicPayloadScan": {
+      "textFiles": 62,
+      "findings": 0
+    },
+    "localBrowser": {
+      "beginLessonNavigationPassed": true,
+      "pilotVideoPlayback": {
+        "readyState": 4,
+        "currentTimeSeconds": 4.143994,
+        "paused": false,
+        "mediaError": null
+      }
+    },
+    "liveHttp": {
+      "status": "passed",
+      "baseUrl": "https://course.trustcore.50by50.dev",
+      "checkedAt": "2026-12-02T03:44:01.428097+00:00",
+      "assetCount": 93,
+      "mediaRangeFiles": 20,
+      "rangeChecks": 80,
+      "homepageAndSkillLink": true,
+      "unknownRouteStatus": 404,
+      "assets": [
+        {
+          "path": "index.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "guide.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "curriculum.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "curriculum.json",
+          "headStatus": 200,
+          "contentType": "application/json",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "style-preview/preview.css",
+          "headStatus": 200,
+          "contentType": "text/css",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "motion/presentation.css",
+          "headStatus": 200,
+          "contentType": "text/css",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "motion/visuals.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "motion/player.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "motion/approved-opening.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/03.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/02.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/05.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/09.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/08.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/04.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/07.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/10.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/06.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "lessons/01.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "pilot/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "pilot/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "pilot/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "pilot/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "pilot/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "pilot/lesson-01.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "pilot/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "assets/course.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "assets/course.css",
+          "headStatus": 200,
+          "contentType": "text/css",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "downloads/Idea-to-Build-Skill.zip",
+          "headStatus": 200,
+          "contentType": "application/zip",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/03/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/03/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/03/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/03/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/03/lesson-03.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/03/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/03/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/04/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/04/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/04/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/04/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/04/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/04/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/04/lesson-04.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/05/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/05/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/05/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/05/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/05/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/05/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/05/lesson-05.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/02/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/02/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/02/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/02/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/02/lesson-02.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/02/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/02/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/10/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/10/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/10/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/10/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/10/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/10/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/10/lesson-10.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/07/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/07/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/07/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/07/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/07/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/07/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/07/lesson-07.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/09/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/09/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/09/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/09/lesson-09.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/09/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/09/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/09/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/08/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/08/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/08/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/08/lesson-08.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/08/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/08/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/08/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/06/captions.vtt",
+          "headStatus": 200,
+          "contentType": "text/vtt; charset=utf-8",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/06/presentation-data.js",
+          "headStatus": 200,
+          "contentType": "text/javascript",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/06/poster.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/06/presentation.html",
+          "headStatus": 200,
+          "contentType": "text/html",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/06/narration.m4a",
+          "headStatus": 200,
+          "contentType": "audio/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "productions/06/transcript.md",
+          "headStatus": 200,
+          "contentType": "text/markdown",
+          "mediaRangesVerified": false
+        },
+        {
+          "path": "productions/06/lesson-06.mp4",
+          "headStatus": 200,
+          "contentType": "video/mp4",
+          "mediaRangesVerified": true
+        },
+        {
+          "path": "motion/assets/performer.png",
+          "headStatus": 200,
+          "contentType": "image/png",
+          "mediaRangesVerified": false
+        }
+      ],
+      "verifier": "curl; Python default User-Agent is rejected by the existing Cloudflare Browser Integrity Check (1010); no security settings were changed."
+    },
+    "liveBrowser": {
+      "beginLessonNavigationPassed": true,
+      "animatedPresentationPlaybackAndThirdChapterSelections": 10,
+      "allPresentationAudioReadyState": 4,
+      "representativeVideoPlaybackLessons": ["01", "02", "06"],
+      "representativeVideoTimeSeconds": [6.710427, 8.758635, 46.05627],
+      "pilotKeyboardSeekingPassed": true,
+      "consoleErrors": 0,
+      "limitations": "Representative video playback; no complete human watch-through or physical-device/Safari test claimed."
+    }
+  },
+  "auth": "Existing Astra Wrangler login refreshed; no new access grant or credential transfer",
+  "emailStatus": "sent",
+  "url": "https://course.trustcore.50by50.dev/",
+  "deployment": {
+    "id": "68a370b1-0bc9-4980-ba89-e7fb6341c044",
+    "versionId": "e77d65d0-3fc0-4693-a196-c5d0499cad03",
+    "trafficPercent": 100,
+    "customDomainBindingId": "62621f2f14aa28276ec4ef4268c1fa8cd0606a26",
+    "certificateId": "80a164f6-3147-4f17-824f-556d62ea1c38",
+    "tls": "TLS 1.3; Google Trust Services exact-host certificate; independent Mac HTTPS 200",
+    "host": "win-astra",
+    "wranglerVersion": "4.137.0",
+    "remoteEvidenceDirectory": "C:/Users/trustcore-rdp/course-hosting-evidence-2026-12-01",
+    "resourceChanges": [
+      "New trustcore-course Worker and static assets",
+      "New managed course subdomain, DNS, and certificate"
+    ],
+    "existingResourcesUnchanged": true,
+    "newCredentialGrants": false,
+    "planChanges": false
+  },
+  "email": {
+    "messageId": "1a234de0f22591f6",
+    "threadId": "1a234de0f22591f6",
+    "attachment": "Idea-to-Build-Skill.zip",
+    "attachmentBytes": 6623,
+    "sentAfterLiveVerification": true,
+    "sentReadbackVerified": true
+  }
+}

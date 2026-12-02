@@ -1,8 +1,9 @@
 # Hosted course package
 
 This folder builds the complete **From Idea to Build** learner site for ordinary static hosting.
-The proposed address is `course.trustcore.50by50.dev`. Hosting is isolated from Justin's website
-and from other TrustCore services; this build makes no deployment, DNS, provider, or email changes.
+The live address is [course.trustcore.50by50.dev](https://course.trustcore.50by50.dev/). Hosting is isolated from Justin's website
+and from other TrustCore services. The builder makes no provider changes; deployment is a separate
+authorized step. The first release was verified and shared on December 1, 2026.
 
 The hosted course requires no sign-in. Learners open the lessons online and download the reusable
 skill separately from the homepage. Progress remains local to each learner's browser. There is no
