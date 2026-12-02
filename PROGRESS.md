@@ -1,12 +1,24 @@
 # Progress
 
+## 2026-12-01 — course archived separately and local copies removed
+
+The complete course and skill now live in the private personal repository
+[djd39448/from-idea-to-build-course](https://github.com/djd39448/from-idea-to-build-course).
+A fresh GitHub clone verified all 721 original source files, 507 narration records, 48 tests,
+and a byte-identical 95-file hosted build. Both release ZIPs passed fresh-download checksums.
+After verification, the authorized local course/caches/archives were removed (2.68 GB of files).
+The [hosted course](https://course.trustcore.50by50.dev/) remains live; the installed skill,
+Justin runtime, and existing Git history are preserved. See
+[migration receipt](<Trace Capture/Social Media Manager/COURSE_MIGRATION_RECEIPT.json>) and
+[restore instructions](<Trace Capture/Social Media Manager/COURSE_MOVED.md>).
+
 ## 2026-11-07 — local course animation rollout
 
 Dave approved the animated visual style and all ten course presentations/videos are updated,
-with all 130 Brian narration clips preserved. This is the separate local course in
-`Trace Capture/Social Media Manager/course/`; no Justin runtime, website deployment, or
-external integration was changed. See [course handoff](<Trace Capture/Social Media Manager/course/HANDOFF.md>)
-and [rollout evidence](<Trace Capture/Social Media Manager/course/motion/rollout-evidence.json>).
+with all 130 Brian narration clips preserved. The course now lives in its
+[own private repository](https://github.com/djd39448/from-idea-to-build-course); no Justin runtime, website deployment, or
+external integration was changed. See [course handoff](https://github.com/djd39448/from-idea-to-build-course/blob/main/course/HANDOFF.md)
+and [rollout evidence](https://github.com/djd39448/from-idea-to-build-course/blob/main/course/motion/rollout-evidence.json).
 Course regression tests and media checks pass. Repository lint, type checking, and build pass;
 six unchanged booking tests fail because their October 2026 consultation dates are now past.
 

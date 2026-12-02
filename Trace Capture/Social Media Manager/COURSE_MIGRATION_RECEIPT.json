@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "completedAtUtc": "2026-12-02T04:20:50.827559+00:00",
+  "repository": "https://github.com/djd39448/from-idea-to-build-course",
+  "verifiedCommit": "a608d67306a47df90df3b4d8e21f6bdc5c68df5e",
+  "releaseId": 465806004,
+  "verifiedBeforeDeletion": true,
+  "removed": [
+    {
+      "path": "/Users/davedobbins/Documents/Justin Leblanc/Trace Capture/Social Media Manager/course",
+      "files": 1365,
+      "bytes": 1740042342,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/Users/davedobbins/Documents/Justin Leblanc/Trace Capture/Social Media Manager/course-design",
+      "files": 3,
+      "bytes": 24574,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/Users/davedobbins/Documents/Justin Leblanc/Trace Capture/Social Media Manager/deliveries",
+      "files": 3,
+      "bytes": 226446175,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/Users/davedobbins/Documents/Justin Leblanc/Trace Capture/Social Media Manager/index.html",
+      "files": 1,
+      "bytes": 128991,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/tmp/course-release-2026-12-01.tar",
+      "files": 1,
+      "bytes": 234557440,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/var/folders/w9/vpx_fjzs1_702_bs9xprl7c00000gn/T/idea-to-build-leah-2uc7mwu0",
+      "files": 101,
+      "bytes": 234371502,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/var/folders/w9/vpx_fjzs1_702_bs9xprl7c00000gn/T/course-zip-verify-xbio4b0c",
+      "files": 96,
+      "bytes": 234359833,
+      "absentAfterCleanup": true
+    },
+    {
+      "path": "/tmp/course-range-debug",
+      "files": 1,
+      "bytes": 9407548,
+      "absentAfterCleanup": true
+    }
+  ],
+  "originalFileCount": 721,
+  "immutableNarrationFiles": 507,
+  "testsPassed": 48,
+  "preserved": [
+    "Installed ~/.codex/skills/idea-to-build skill",
+    "Unrelated Justin app and Git history",
+    "Live Cloudflare course deployment"
+  ],
+  "removedFiles": 1571,
+  "removedBytes": 2679338405
+}
